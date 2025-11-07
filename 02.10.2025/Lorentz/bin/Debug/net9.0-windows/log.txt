@@ -1,0 +1,3 @@
+Prędkość: 15000 (skala 0,500)
+Długość początkowa: 1
+Długość skrócona: 0,866025

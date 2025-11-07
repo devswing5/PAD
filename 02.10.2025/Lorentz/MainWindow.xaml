@@ -1,0 +1,21 @@
+﻿<Window x:Class="Lorentz.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Lorentz"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <TextBox x:Name="szybkosc" HorizontalAlignment="Left" Margin="175,129,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+        <TextBox HorizontalAlignment="Left" Margin="175,182,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+        <TextBox x:Name="dlugosc" HorizontalAlignment="Left" Margin="175,239,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+        <Button x:Name="oblicz" Content="Oblicz" HorizontalAlignment="Left" Margin="428,167,0,0" VerticalAlignment="Top" Height="39" Width="67" Click="oblicz_Click"/>
+        <Label Content="km/s" HorizontalAlignment="Left" Margin="295,125,0,0" VerticalAlignment="Top"/>
+        <Label Content="Długość początkowa" HorizontalAlignment="Left" Margin="295,235,0,0" VerticalAlignment="Top"/>
+        <Label Content="km/s" HorizontalAlignment="Left" Margin="294,180,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="wynik" HorizontalAlignment="Left" Margin="428,125,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="67" Height="37"/>
+
+
+    </Grid>
+</Window>

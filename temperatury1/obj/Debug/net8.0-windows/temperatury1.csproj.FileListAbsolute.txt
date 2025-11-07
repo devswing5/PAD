@@ -1,0 +1,4 @@
+C:\4Mgr2\temperatury1\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\4Mgr2\temperatury1\obj\Debug\net8.0-windows\App.g.cs
+C:\4Mgr2\temperatury1\obj\Debug\net8.0-windows\temperatury1_MarkupCompile.cache
+C:\4Mgr2\temperatury1\obj\Debug\net8.0-windows\temperatury1_MarkupCompile.lref

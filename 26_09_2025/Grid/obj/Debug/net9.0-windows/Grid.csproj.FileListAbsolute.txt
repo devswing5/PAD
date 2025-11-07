@@ -1,0 +1,9 @@
+C:\4Mgr2\26_09_2025\Grid\obj\Debug\net9.0-windows\MainWindow.baml
+C:\4Mgr2\26_09_2025\Grid\obj\Debug\net9.0-windows\MainWindow.g.cs
+C:\4Mgr2\26_09_2025\Grid\obj\Debug\net9.0-windows\App.g.cs
+C:\4Mgr2\26_09_2025\Grid\obj\Debug\net9.0-windows\Grid_MarkupCompile.cache
+C:\4Mgr2\26_09_2025\Grid\obj\Debug\net9.0-windows\Grid.g.resources
+C:\4Mgr2\26_09_2025\Grid\obj\Debug\net9.0-windows\Grid.GeneratedMSBuildEditorConfig.editorconfig
+C:\4Mgr2\26_09_2025\Grid\obj\Debug\net9.0-windows\Grid.AssemblyInfoInputs.cache
+C:\4Mgr2\26_09_2025\Grid\obj\Debug\net9.0-windows\Grid.AssemblyInfo.cs
+C:\4Mgr2\26_09_2025\Grid\obj\Debug\net9.0-windows\Grid.csproj.CoreCompileInputs.cache
